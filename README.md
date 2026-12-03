@@ -2,6 +2,8 @@
 
 Full-stack website and content-management system for Cakes By Shiddat.
 
+**[Visit the storefront](https://cakesbyshiddat.vercel.app)** · [Deployment guide](deployment.md)
+
 ## Technology
 
 - Public website: React, TypeScript, Vite, Tailwind CSS, TanStack Query
